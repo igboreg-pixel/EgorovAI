@@ -1,0 +1,25 @@
+# Secrets and authentication
+.env
+.env.*
+!.env.example
+**/auth.json
+**/*token*
+**/*secret*
+**/*apikey*
+**/*api_key*
+
+# Local application data
+manager/diagnostics/*
+!manager/diagnostics/.gitkeep
+.codex/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local builds and caches
+**/builds/tmp/
+**/.cache/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+venv/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+reports/demo_niche_*.md
+*.log
+.env
+

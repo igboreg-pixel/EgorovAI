@@ -1,0 +1,11 @@
+[project]
+name = "egorov-ai"
+version = "0.1.0"
+description = "Local multi-agent game studio foundation"
+requires-python = ">=3.14,<3.15"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+

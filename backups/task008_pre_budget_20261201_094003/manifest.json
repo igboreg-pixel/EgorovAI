@@ -1,0 +1,478 @@
+{
+  "status": "complete",
+  "started_at": "2026-12-01T09:40:03.332233+03:00",
+  "completed_at": "2026-12-01T09:40:03.784034+03:00",
+  "backup_method": "sqlite3.Connection.backup",
+  "target": "D:\\EgorovAI\\backups\\task008_pre_budget_20261201_094003",
+  "sources": {
+    "database": {
+      "path": "D:\\EgorovAI\\data\\egorov_ai.db",
+      "physical_main_file_size": 180224,
+      "physical_main_file_sha256": "c085dfade20649a2101b7cc10537578894350253e9a2caa94f5c1f52fda20b27",
+      "wal_shm_policy": "Source WAL/SHM files were not copied. A consistent SQLite Backup API snapshot was used."
+    },
+    "agents": {
+      "path": "D:\\EgorovAI\\agents",
+      "directory_count": 1,
+      "file_count": 12,
+      "total_bytes": 31074,
+      "directories": [
+        "roles"
+      ],
+      "files": {
+        "registry.json": {
+          "size": 4069,
+          "sha256": "17be82b1058af834eccf38e663967f1aefa5bd6f217f96a056ee96edcea4d339"
+        },
+        "roles/01_COORDINATOR_RU.md": {
+          "size": 3264,
+          "sha256": "6f99104fc4f1553c029603a2a4f2f1796d9ca5ca2172cab0f2adf8ffc27cc280"
+        },
+        "roles/02_MARKET_RESEARCH_RU.md": {
+          "size": 2410,
+          "sha256": "c7c4520296d3c99e561364f7225501540e32fe110a2c81d42a733f0b53b25c22"
+        },
+        "roles/03_COMPETITOR_ANALYST_RU.md": {
+          "size": 2368,
+          "sha256": "e3a585647679ac6b3b0525f08ce1b87bc0f09a87c2560df21ea9c20bfcdb59b8"
+        },
+        "roles/04_PRODUCER_RU.md": {
+          "size": 2214,
+          "sha256": "eef9cc4ad22557f37f67ea79a5f8a49e5ca71a028c4677054068d0bcc6cda913"
+        },
+        "roles/05_GAME_DESIGNER_RU.md": {
+          "size": 2327,
+          "sha256": "c227a53da1360ca664e7a74c59aaf2881704d1839397bffba70b84fa1503dc6e"
+        },
+        "roles/06_DEVELOPER_RU.md": {
+          "size": 2659,
+          "sha256": "9bfcd392b56b4e7aa2a44b2ccf8ed4b7da969461b872b1bf45bc4ddd5c2763ca"
+        },
+        "roles/07_ART_AUDIO_RU.md": {
+          "size": 2448,
+          "sha256": "b32874fe3de786be2da044c3c6358a0f1e366a08d21f631bf5105d62421b3776"
+        },
+        "roles/08_QA_RU.md": {
+          "size": 2290,
+          "sha256": "4f5f4c09812c99b9485b6ead8b01401762abe68c71517ee3c9b1adb13b22de81"
+        },
+        "roles/09_RELEASE_MANAGER_RU.md": {
+          "size": 2374,
+          "sha256": "7b3862c7e42d49c71c76acd45661592003b6d291e57d5a32688b51282b0c39d5"
+        },
+        "roles/10_MONETIZATION_RU.md": {
+          "size": 2288,
+          "sha256": "ae2d1219c682c05f21b60eae22ba0637c52077782b36b1bdec2cedc9c1c01374"
+        },
+        "roles/11_BUSINESS_ANALYST_RU.md": {
+          "size": 2363,
+          "sha256": "fed03b1a5f6fe512a86002166213fbcd351dea9dda8f7c95dd65c74af8f35870"
+        }
+      },
+      "symlinks": {}
+    },
+    "pulse_station": {
+      "path": "D:\\EgorovAI\\games\\pulse-station",
+      "directory_count": 21,
+      "file_count": 30,
+      "total_bytes": 1394257,
+      "directories": [
+        "agents",
+        "android",
+        "android/app",
+        "android/app/src",
+        "android/app/src/main",
+        "android/app/src/main/assets",
+        "android/app/src/main/assets/assets",
+        "android/app/src/main/java",
+        "android/app/src/main/java/ru",
+        "android/app/src/main/java/ru/egorovgames",
+        "android/app/src/main/java/ru/egorovgames/pulsestation",
+        "android/app/src/main/res",
+        "android/app/src/main/res/drawable",
+        "android/app/src/main/res/values",
+        "dist",
+        "dist/yandex-games",
+        "dist/yandex-games/assets",
+        "docs",
+        "scripts",
+        "web",
+        "web/assets"
+      ],
+      "files": {
+        "EGOROV_AI_TASK_008.md": {
+          "size": 14882,
+          "sha256": "a947b0e7da0880e9cc5e225bc8f5f6504ff912a83e0cef7c2e8d737cd925f96d"
+        },
+        "README_RU.md": {
+          "size": 3897,
+          "sha256": "45301e8bf16581526f794de4097f6d4bc82817bc3a4fd06ea676e9c160f87db9"
+        },
+        "START_GAME.bat": {
+          "size": 72,
+          "sha256": "7387652c51a6cea217a8a1f87b6c56cbc31f67ead8845624e82b9d2519f50f39"
+        },
+        "START_HERE_RU.md": {
+          "size": 3849,
+          "sha256": "f0ed4d1db4592379d8d13b59a5591cf06b8338613a1433de4270c779e7dd49c3"
+        },
+        "agents/ROLE_ASSIGNMENTS_RU.md": {
+          "size": 3740,
+          "sha256": "ab13451d26cd6cab20b4339ef46c34febe5e410f89fb7f0f522e1a9fa35335b2"
+        },
+        "android/README_ANDROID_RU.md": {
+          "size": 1038,
+          "sha256": "0550f1c860f11107d1edbf03bf057b2da944eee3f8fa4a2f0488e18f6bc1ee07"
+        },
+        "android/app/build.gradle.kts": {
+          "size": 874,
+          "sha256": "a6133e932b0a47324e4677b8d5ce2f1802809f97f3dc3caeb69651708a58c9b8"
+        },
+        "android/app/src/main/AndroidManifest.xml": {
+          "size": 850,
+          "sha256": "2635e97f6da6b3cc1f15515ec10a779461bacf00e2244c9f49ba326e0fb05130"
+        },
+        "android/app/src/main/assets/assets/station-keyart.webp": {
+          "size": 289162,
+          "sha256": "446f2e1e5187a7e7fbc54e0cb1835581656128bde3b6ebda7bc3d33e2b572f50"
+        },
+        "android/app/src/main/assets/index.html": {
+          "size": 44778,
+          "sha256": "12962626582d9d62310998e8bd7e78905d62071f6bbd3b10c5e158489a99675d"
+        },
+        "android/app/src/main/java/ru/egorovgames/pulsestation/MainActivity.java": {
+          "size": 4120,
+          "sha256": "c1bd44f4a04b6dceb7b5679277a4cabaae3d54e3eab2c657782c974cd06b5c5d"
+        },
+        "android/app/src/main/res/drawable/ic_launcher.xml": {
+          "size": 662,
+          "sha256": "8acf807cee85ec1d8e97da96df249eeab679dcd45c9f19df6764a83f0a6014cf"
+        },
+        "android/app/src/main/res/values/styles.xml": {
+          "size": 632,
+          "sha256": "793792b1fab6f0c2c4284689510a07ec37d6a2dc9093053bf5455f95f7a3f0cf"
+        },
+        "android/build.gradle.kts": {
+          "size": 74,
+          "sha256": "966fb16c81800d8b941dcaea2339c97fc548cc589303521f1f5ecb92401e6ab0"
+        },
+        "android/gradle.properties": {
+          "size": 131,
+          "sha256": "0b1dd0723985c448afa74ec2c687ee72bf3b1ff0da5813972e8ca5256cf5281d"
+        },
+        "android/settings.gradle.kts": {
+          "size": 330,
+          "sha256": "089b3c79fe82dd34b9786b2826c4b1dc484bf492aa3b27362cc8fe5b2465fa3d"
+        },
+        "dist/PulseStation-YandexHTML5.zip": {
+          "size": 304736,
+          "sha256": "8b4797f8f4dce50e583cedb57774867902e2ad3e7f51bc1aa75b466be2276ed2"
+        },
+        "dist/yandex-games/assets/station-keyart.webp": {
+          "size": 289162,
+          "sha256": "446f2e1e5187a7e7fbc54e0cb1835581656128bde3b6ebda7bc3d33e2b572f50"
+        },
+        "dist/yandex-games/index.html": {
+          "size": 44778,
+          "sha256": "12962626582d9d62310998e8bd7e78905d62071f6bbd3b10c5e158489a99675d"
+        },
+        "docs/ART_CREDITS_RU.md": {
+          "size": 1376,
+          "sha256": "b51b4f0ebb8bdb32baeee06b87aa85f419599963a9bbd17c6337d5ed395a0819"
+        },
+        "docs/GDD_RU.md": {
+          "size": 9159,
+          "sha256": "453e4706aa39ada9d899385ad09346e763be1b9bb52fe8aa450a5d0da6594367"
+        },
+        "docs/REFERENCE_NOTES_RU.md": {
+          "size": 4011,
+          "sha256": "4ef5abd001e2a4f60c81a54ec8889be84a0926a2befa10e2465ff838436350c4"
+        },
+        "docs/YANDEX_RELEASE_CHECKLIST_RU.md": {
+          "size": 3677,
+          "sha256": "44291aa17746e15f0011c457aa56193f49bd660c5723bdd6200a825c885a9b39"
+        },
+        "scripts/BUILD_APK.ps1": {
+          "size": 2764,
+          "sha256": "8d280c985e4279754dc5dd07103edbdf4a3b3a6876d39055eb7bf3b97a9186b6"
+        },
+        "scripts/INSTALL_TO_EGOROVAI.ps1": {
+          "size": 1691,
+          "sha256": "ed68ad798c049b650d06453752ece6639eab5f36f6146bb3dcd2fb644b9b9557"
+        },
+        "scripts/package_release.py": {
+          "size": 814,
+          "sha256": "85cb5dcf62594b687fb0e6bceeeab1ca5eeed3983541e3a0fb2d226d90373e11"
+        },
+        "scripts/smoke_test.py": {
+          "size": 3874,
+          "sha256": "5cb2e184f5eb3361f144d09ab038a284a444388e2bbe27341fa85db10dcf281b"
+        },
+        "web/assets/station-keyart.webp": {
+          "size": 289162,
+          "sha256": "446f2e1e5187a7e7fbc54e0cb1835581656128bde3b6ebda7bc3d33e2b572f50"
+        },
+        "web/game.js": {
+          "size": 25184,
+          "sha256": "2462b964d53957ef5246f102870ff6be419fdf91bf1122e77819b997a3c35f49"
+        },
+        "web/index.html": {
+          "size": 44778,
+          "sha256": "12962626582d9d62310998e8bd7e78905d62071f6bbd3b10c5e158489a99675d"
+        }
+      },
+      "symlinks": {}
+    }
+  },
+  "outputs": {
+    "database": {
+      "path": "D:\\EgorovAI\\backups\\task008_pre_budget_20261201_094003\\egorov_ai.db",
+      "size": 180224,
+      "sha256": "01919cd2ee41950ea176ee1281341fed083b431bb96d70076c2269d11d608d47"
+    },
+    "agents": {
+      "path": "D:\\EgorovAI\\backups\\task008_pre_budget_20261201_094003\\agents",
+      "directory_count": 1,
+      "file_count": 12,
+      "total_bytes": 31074,
+      "directories": [
+        "roles"
+      ],
+      "files": {
+        "registry.json": {
+          "size": 4069,
+          "sha256": "17be82b1058af834eccf38e663967f1aefa5bd6f217f96a056ee96edcea4d339"
+        },
+        "roles/01_COORDINATOR_RU.md": {
+          "size": 3264,
+          "sha256": "6f99104fc4f1553c029603a2a4f2f1796d9ca5ca2172cab0f2adf8ffc27cc280"
+        },
+        "roles/02_MARKET_RESEARCH_RU.md": {
+          "size": 2410,
+          "sha256": "c7c4520296d3c99e561364f7225501540e32fe110a2c81d42a733f0b53b25c22"
+        },
+        "roles/03_COMPETITOR_ANALYST_RU.md": {
+          "size": 2368,
+          "sha256": "e3a585647679ac6b3b0525f08ce1b87bc0f09a87c2560df21ea9c20bfcdb59b8"
+        },
+        "roles/04_PRODUCER_RU.md": {
+          "size": 2214,
+          "sha256": "eef9cc4ad22557f37f67ea79a5f8a49e5ca71a028c4677054068d0bcc6cda913"
+        },
+        "roles/05_GAME_DESIGNER_RU.md": {
+          "size": 2327,
+          "sha256": "c227a53da1360ca664e7a74c59aaf2881704d1839397bffba70b84fa1503dc6e"
+        },
+        "roles/06_DEVELOPER_RU.md": {
+          "size": 2659,
+          "sha256": "9bfcd392b56b4e7aa2a44b2ccf8ed4b7da969461b872b1bf45bc4ddd5c2763ca"
+        },
+        "roles/07_ART_AUDIO_RU.md": {
+          "size": 2448,
+          "sha256": "b32874fe3de786be2da044c3c6358a0f1e366a08d21f631bf5105d62421b3776"
+        },
+        "roles/08_QA_RU.md": {
+          "size": 2290,
+          "sha256": "4f5f4c09812c99b9485b6ead8b01401762abe68c71517ee3c9b1adb13b22de81"
+        },
+        "roles/09_RELEASE_MANAGER_RU.md": {
+          "size": 2374,
+          "sha256": "7b3862c7e42d49c71c76acd45661592003b6d291e57d5a32688b51282b0c39d5"
+        },
+        "roles/10_MONETIZATION_RU.md": {
+          "size": 2288,
+          "sha256": "ae2d1219c682c05f21b60eae22ba0637c52077782b36b1bdec2cedc9c1c01374"
+        },
+        "roles/11_BUSINESS_ANALYST_RU.md": {
+          "size": 2363,
+          "sha256": "fed03b1a5f6fe512a86002166213fbcd351dea9dda8f7c95dd65c74af8f35870"
+        }
+      },
+      "symlinks": {}
+    },
+    "pulse_station": {
+      "path": "D:\\EgorovAI\\backups\\task008_pre_budget_20261201_094003\\pulse-station",
+      "directory_count": 21,
+      "file_count": 30,
+      "total_bytes": 1394257,
+      "directories": [
+        "agents",
+        "android",
+        "android/app",
+        "android/app/src",
+        "android/app/src/main",
+        "android/app/src/main/assets",
+        "android/app/src/main/assets/assets",
+        "android/app/src/main/java",
+        "android/app/src/main/java/ru",
+        "android/app/src/main/java/ru/egorovgames",
+        "android/app/src/main/java/ru/egorovgames/pulsestation",
+        "android/app/src/main/res",
+        "android/app/src/main/res/drawable",
+        "android/app/src/main/res/values",
+        "dist",
+        "dist/yandex-games",
+        "dist/yandex-games/assets",
+        "docs",
+        "scripts",
+        "web",
+        "web/assets"
+      ],
+      "files": {
+        "EGOROV_AI_TASK_008.md": {
+          "size": 14882,
+          "sha256": "a947b0e7da0880e9cc5e225bc8f5f6504ff912a83e0cef7c2e8d737cd925f96d"
+        },
+        "README_RU.md": {
+          "size": 3897,
+          "sha256": "45301e8bf16581526f794de4097f6d4bc82817bc3a4fd06ea676e9c160f87db9"
+        },
+        "START_GAME.bat": {
+          "size": 72,
+          "sha256": "7387652c51a6cea217a8a1f87b6c56cbc31f67ead8845624e82b9d2519f50f39"
+        },
+        "START_HERE_RU.md": {
+          "size": 3849,
+          "sha256": "f0ed4d1db4592379d8d13b59a5591cf06b8338613a1433de4270c779e7dd49c3"
+        },
+        "agents/ROLE_ASSIGNMENTS_RU.md": {
+          "size": 3740,
+          "sha256": "ab13451d26cd6cab20b4339ef46c34febe5e410f89fb7f0f522e1a9fa35335b2"
+        },
+        "android/README_ANDROID_RU.md": {
+          "size": 1038,
+          "sha256": "0550f1c860f11107d1edbf03bf057b2da944eee3f8fa4a2f0488e18f6bc1ee07"
+        },
+        "android/app/build.gradle.kts": {
+          "size": 874,
+          "sha256": "a6133e932b0a47324e4677b8d5ce2f1802809f97f3dc3caeb69651708a58c9b8"
+        },
+        "android/app/src/main/AndroidManifest.xml": {
+          "size": 850,
+          "sha256": "2635e97f6da6b3cc1f15515ec10a779461bacf00e2244c9f49ba326e0fb05130"
+        },
+        "android/app/src/main/assets/assets/station-keyart.webp": {
+          "size": 289162,
+          "sha256": "446f2e1e5187a7e7fbc54e0cb1835581656128bde3b6ebda7bc3d33e2b572f50"
+        },
+        "android/app/src/main/assets/index.html": {
+          "size": 44778,
+          "sha256": "12962626582d9d62310998e8bd7e78905d62071f6bbd3b10c5e158489a99675d"
+        },
+        "android/app/src/main/java/ru/egorovgames/pulsestation/MainActivity.java": {
+          "size": 4120,
+          "sha256": "c1bd44f4a04b6dceb7b5679277a4cabaae3d54e3eab2c657782c974cd06b5c5d"
+        },
+        "android/app/src/main/res/drawable/ic_launcher.xml": {
+          "size": 662,
+          "sha256": "8acf807cee85ec1d8e97da96df249eeab679dcd45c9f19df6764a83f0a6014cf"
+        },
+        "android/app/src/main/res/values/styles.xml": {
+          "size": 632,
+          "sha256": "793792b1fab6f0c2c4284689510a07ec37d6a2dc9093053bf5455f95f7a3f0cf"
+        },
+        "android/build.gradle.kts": {
+          "size": 74,
+          "sha256": "966fb16c81800d8b941dcaea2339c97fc548cc589303521f1f5ecb92401e6ab0"
+        },
+        "android/gradle.properties": {
+          "size": 131,
+          "sha256": "0b1dd0723985c448afa74ec2c687ee72bf3b1ff0da5813972e8ca5256cf5281d"
+        },
+        "android/settings.gradle.kts": {
+          "size": 330,
+          "sha256": "089b3c79fe82dd34b9786b2826c4b1dc484bf492aa3b27362cc8fe5b2465fa3d"
+        },
+        "dist/PulseStation-YandexHTML5.zip": {
+          "size": 304736,
+          "sha256": "8b4797f8f4dce50e583cedb57774867902e2ad3e7f51bc1aa75b466be2276ed2"
+        },
+        "dist/yandex-games/assets/station-keyart.webp": {
+          "size": 289162,
+          "sha256": "446f2e1e5187a7e7fbc54e0cb1835581656128bde3b6ebda7bc3d33e2b572f50"
+        },
+        "dist/yandex-games/index.html": {
+          "size": 44778,
+          "sha256": "12962626582d9d62310998e8bd7e78905d62071f6bbd3b10c5e158489a99675d"
+        },
+        "docs/ART_CREDITS_RU.md": {
+          "size": 1376,
+          "sha256": "b51b4f0ebb8bdb32baeee06b87aa85f419599963a9bbd17c6337d5ed395a0819"
+        },
+        "docs/GDD_RU.md": {
+          "size": 9159,
+          "sha256": "453e4706aa39ada9d899385ad09346e763be1b9bb52fe8aa450a5d0da6594367"
+        },
+        "docs/REFERENCE_NOTES_RU.md": {
+          "size": 4011,
+          "sha256": "4ef5abd001e2a4f60c81a54ec8889be84a0926a2befa10e2465ff838436350c4"
+        },
+        "docs/YANDEX_RELEASE_CHECKLIST_RU.md": {
+          "size": 3677,
+          "sha256": "44291aa17746e15f0011c457aa56193f49bd660c5723bdd6200a825c885a9b39"
+        },
+        "scripts/BUILD_APK.ps1": {
+          "size": 2764,
+          "sha256": "8d280c985e4279754dc5dd07103edbdf4a3b3a6876d39055eb7bf3b97a9186b6"
+        },
+        "scripts/INSTALL_TO_EGOROVAI.ps1": {
+          "size": 1691,
+          "sha256": "ed68ad798c049b650d06453752ece6639eab5f36f6146bb3dcd2fb644b9b9557"
+        },
+        "scripts/package_release.py": {
+          "size": 814,
+          "sha256": "85cb5dcf62594b687fb0e6bceeeab1ca5eeed3983541e3a0fb2d226d90373e11"
+        },
+        "scripts/smoke_test.py": {
+          "size": 3874,
+          "sha256": "5cb2e184f5eb3361f144d09ab038a284a444388e2bbe27341fa85db10dcf281b"
+        },
+        "web/assets/station-keyart.webp": {
+          "size": 289162,
+          "sha256": "446f2e1e5187a7e7fbc54e0cb1835581656128bde3b6ebda7bc3d33e2b572f50"
+        },
+        "web/game.js": {
+          "size": 25184,
+          "sha256": "2462b964d53957ef5246f102870ff6be419fdf91bf1122e77819b997a3c35f49"
+        },
+        "web/index.html": {
+          "size": 44778,
+          "sha256": "12962626582d9d62310998e8bd7e78905d62071f6bbd3b10c5e158489a99675d"
+        }
+      },
+      "symlinks": {}
+    }
+  },
+  "sqlite_validation": {
+    "integrity_check": [
+      "ok"
+    ],
+    "foreign_key_check": [],
+    "schema_migrations": [
+      1,
+      2,
+      3
+    ],
+    "table_counts": {
+      "agents": 11,
+      "approvals": 0,
+      "audit_events": 50,
+      "budget_config": 1,
+      "budget_ledger": 4,
+      "executor_lock": 1,
+      "memories": 4,
+      "provider_runs": 1,
+      "schema_migrations": 3,
+      "task_dependencies": 3,
+      "task_transitions": 26,
+      "tasks": 6,
+      "workflow_runs": 1
+    }
+  },
+  "verification": {
+    "agents_hashes_match": true,
+    "pulse_station_hashes_match": true,
+    "source_directories_unchanged_during_copy": true,
+    "source_sidecars_copied": false
+  }
+}

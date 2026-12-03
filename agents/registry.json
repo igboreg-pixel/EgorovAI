@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "execution_model": "single_coordinator_sequential_roles",
+  "roles": [
+    {
+      "id": "coordinator",
+      "order": 1,
+      "name": "Coordinator",
+      "instruction_path": "agents/roles/01_COORDINATOR_RU.md",
+      "tools": ["sqlite", "json", "markdown", "local_files", "git"],
+      "allowed_actions": ["manage_tasks", "manage_workflows", "read_memory", "write_memory", "request_approval", "paid_external_request", "change_budget_policy", "publish_game", "financial_operation", "install_software", "modify_gdevelop_project", "delete_data", "connect_mcp", "desktop_control"]
+    },
+    {
+      "id": "market_research",
+      "order": 2,
+      "name": "Market Research",
+      "instruction_path": "agents/roles/02_MARKET_RESEARCH_RU.md",
+      "tools": ["sqlite", "json", "markdown", "local_files"],
+      "allowed_actions": ["research_market", "read_memory", "write_memory"]
+    },
+    {
+      "id": "competitor_analyst",
+      "order": 3,
+      "name": "Competitor Analyst",
+      "instruction_path": "agents/roles/03_COMPETITOR_ANALYST_RU.md",
+      "tools": ["sqlite", "json", "markdown", "local_files"],
+      "allowed_actions": ["analyze_competitors", "read_memory", "write_memory"]
+    },
+    {
+      "id": "producer",
+      "order": 4,
+      "name": "Producer",
+      "instruction_path": "agents/roles/04_PRODUCER_RU.md",
+      "tools": ["sqlite", "json", "markdown", "local_files"],
+      "allowed_actions": ["plan_project", "prioritize_tasks", "read_budget", "read_memory", "write_memory", "request_approval"]
+    },
+    {
+      "id": "game_designer",
+      "order": 5,
+      "name": "Game Designer",
+      "instruction_path": "agents/roles/05_GAME_DESIGNER_RU.md",
+      "tools": ["sqlite", "json", "markdown", "local_files"],
+      "allowed_actions": ["design_game", "write_gdd", "read_memory", "write_memory"]
+    },
+    {
+      "id": "developer",
+      "order": 6,
+      "name": "Developer",
+      "instruction_path": "agents/roles/06_DEVELOPER_RU.md",
+      "tools": ["sqlite", "json", "markdown", "local_files", "git", "local_tests", "codex_adapter"],
+      "allowed_actions": ["develop_code", "prepare_gdevelop_spec", "run_local_tests", "read_memory", "write_memory", "modify_gdevelop_project", "request_approval"]
+    },
+    {
+      "id": "art_audio",
+      "order": 7,
+      "name": "Art & Audio",
+      "instruction_path": "agents/roles/07_ART_AUDIO_RU.md",
+      "tools": ["json", "markdown", "local_files", "license_register"],
+      "allowed_actions": ["create_assets", "specify_assets", "verify_licenses", "read_memory", "write_memory"]
+    },
+    {
+      "id": "qa",
+      "order": 8,
+      "name": "QA",
+      "instruction_path": "agents/roles/08_QA_RU.md",
+      "tools": ["sqlite", "json", "markdown", "local_files", "local_tests"],
+      "allowed_actions": ["test_builds", "report_defects", "run_local_tests", "read_memory", "write_memory"]
+    },
+    {
+      "id": "release_manager",
+      "order": 9,
+      "name": "Release Manager",
+      "instruction_path": "agents/roles/09_RELEASE_MANAGER_RU.md",
+      "tools": ["sqlite", "json", "markdown", "local_files", "git"],
+      "allowed_actions": ["prepare_release", "validate_release", "read_memory", "write_memory", "publish_game", "request_approval"]
+    },
+    {
+      "id": "monetization",
+      "order": 10,
+      "name": "Monetization",
+      "instruction_path": "agents/roles/10_MONETIZATION_RU.md",
+      "tools": ["sqlite", "json", "markdown", "local_files", "budget_readonly"],
+      "allowed_actions": ["design_monetization", "model_economy", "read_budget", "read_memory", "write_memory", "financial_operation", "request_approval"]
+    },
+    {
+      "id": "business_analyst",
+      "order": 11,
+      "name": "Business Analyst",
+      "instruction_path": "agents/roles/11_BUSINESS_ANALYST_RU.md",
+      "tools": ["sqlite", "json", "markdown", "local_files", "budget_readonly"],
+      "allowed_actions": ["analyze_business", "analyze_metrics", "read_budget", "read_memory", "write_memory", "change_budget_policy", "request_approval"]
+    }
+  ]
+}
+

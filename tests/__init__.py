@@ -1,0 +1,2 @@
+"""Egorov AI automated tests."""
+
